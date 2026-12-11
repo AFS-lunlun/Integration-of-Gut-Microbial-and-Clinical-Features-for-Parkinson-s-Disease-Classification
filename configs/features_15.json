@@ -1,0 +1,21 @@
+{
+  "label_column": "y",
+  "feature_columns": [
+    "g__Lactobacillus",
+    "age",
+    "g__Akkermansia",
+    "bmi",
+    "g__Phascolarctobacterium",
+    "g__Butyricimonas",
+    "g__Porphyromonas",
+    "g__Megasphaera",
+    "g__Roseburia",
+    "g__rc4-4",
+    "g__Bilophila",
+    "g__Finegoldia",
+    "g__WAL_1855D",
+    "g__Anaerostipes",
+    "g__Odoribacter"
+  ],
+  "notes": "Fifteen-feature panel used by the manuscript DNN/SHAP/KAN analyses (13 genera + age + BMI)."
+}

@@ -1,0 +1,18 @@
+{
+  "name": "dnn_15feature",
+  "n_features": 15,
+  "hidden_units": [50, 50],
+  "activations": ["tanh", "tanh"],
+  "output_activation": "sigmoid",
+  "kernel_regularizer": "l2",
+  "l2": 0.001,
+  "optimizer": "adam",
+  "learning_rate": 0.01,
+  "loss": "binary_crossentropy",
+  "batch_size": 1024,
+  "epochs": 1000,
+  "kernel_initializer": "glorot_uniform",
+  "input_centering": "train_mean",
+  "dropout": 0.0,
+  "notes": "Architecture and training settings match the manuscript 15-feature DNN."
+}

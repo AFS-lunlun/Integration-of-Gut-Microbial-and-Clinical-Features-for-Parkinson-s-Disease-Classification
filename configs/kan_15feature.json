@@ -1,0 +1,13 @@
+{
+  "name": "kan_15feature",
+  "width": [15, 1, 1],
+  "steps": 100,
+  "grid": 3,
+  "k": 3,
+  "lamb": 0.001,
+  "base_fun": "identity",
+  "affine_trainable": true,
+  "normalize_input": false,
+  "optimizer": "LBFGS",
+  "notes": "Settings match the manuscript 15-input MultKAN interpretability model."
+}
